@@ -23,7 +23,7 @@ Both compose files read the database credentials and the backend's
 and set a password in both places:
 
 ```sh
-cp .docker.env.example .docker.env
+cp .docker.example.env .docker.env
 ```
 
 ```sh

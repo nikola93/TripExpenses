@@ -3,7 +3,7 @@
 services:
   db:
     image: postgres:17
-    # POSTGRES_USER, POSTGRES_PASSWORD and POSTGRES_DB (copy .docker.env.example).
+    # POSTGRES_USER, POSTGRES_PASSWORD and POSTGRES_DB (copy .docker.example.env).
     env_file:
       - ./.docker.env
     ports:
